@@ -2,136 +2,116 @@
 <html lang="ur" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#063f9e">
-<title>مردوال سون ویلی | Mardwal Soon Valley</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#073d2b">
+<title>Mardwal Soon Valley | مردوال سون ویلی</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#062b79;--blue:#0878dc;--green:#087c39;--gold:#ffcf35}
+:root{--green:#064b30;--gold:#ffd34f;--ink:#16342b}
 *{box-sizing:border-box}
-body{margin:0;background:#eef5fb;color:#172b48;font-family:Inter,Arial,sans-serif;padding-bottom:88px}
-body[dir="rtl"]{font-family:"Noto Nastaliq Urdu",Arial,sans-serif}
-.top{position:relative;overflow:hidden;padding:18px 15px 17px;color:#fff;text-align:center;background:linear-gradient(135deg,#063caa,#0876d5 58%,#05a6c0)}
-.top:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 10% 20%,#ffffff33 0 2px,transparent 3px),radial-gradient(circle at 85% 75%,#ffffff22 0 3px,transparent 4px);background-size:35px 35px;opacity:.8}
-.top-inner{position:relative;max-width:650px;margin:auto}
-.brandrow{display:flex;align-items:center;justify-content:center;gap:12px}
-.logo{width:76px;height:76px;border:3px solid #ffe36a;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#0b783e,#063b93);box-shadow:0 0 0 4px #ffffff55;font-size:38px}
-.brand{font-weight:800;font-size:clamp(21px,5vw,32px);line-height:1.25;text-shadow:0 2px 4px #001d66}
-.brand-en{font-size:clamp(17px,4vw,25px);font-weight:800;direction:ltr;margin-top:3px}
-.motto{display:inline-block;margin-top:10px;padding:5px 20px;border-radius:30px;background:linear-gradient(90deg,#075d2d,#159b48);border:1px solid #c8f7a6;font-size:16px;font-weight:700}
-.lang{position:absolute;top:0;left:0;border:1px solid #ffffff99;border-radius:25px;background:#ffffff20;color:#fff;padding:8px 13px;font-weight:700}
-.searchrow{display:flex;gap:8px;margin:14px auto 0;max-width:650px}
-.searchrow input{flex:1;min-width:0;border:0;border-radius:14px;padding:13px 15px;font-size:15px;box-shadow:0 3px 10px #001b4a33;outline:none}
-.menu{width:58px;border:0;border-radius:14px;background:#07358c;color:white;font-size:25px;box-shadow:0 3px 10px #001b4a55}
-.hero{margin:12px;border-radius:20px;min-height:260px;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;padding:25px 18px;background:linear-gradient(180deg,#001b3c55,#00172dcc),url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=85') center/cover;box-shadow:0 6px 18px #173c6333}
-.hero-content{max-width:600px}
-.welcome-pill{display:inline-block;background:var(--gold);color:#173b19;border-radius:30px;padding:6px 22px;font-weight:800;margin-bottom:8px}
-.hero h1{font-size:clamp(25px,6vw,39px);line-height:1.55;margin:4px 0 8px;text-shadow:0 2px 5px #000}
-.hero p{font-size:16px;line-height:1.9;margin:0 0 16px;text-shadow:0 2px 5px #000}
-.actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
-.actions a{display:inline-block;text-decoration:none;border-radius:30px;padding:10px 19px;font-weight:700}
-.btn-light{background:#fff;color:#07543b}.btn-gold{background:#ffd13d;color:#3e3500}
-.section-title{text-align:center;font-size:21px;font-weight:800;margin:18px 10px 5px;color:#083c8b}
-.section-sub{text-align:center;color:#58718c;font-size:13px;margin:0 12px 12px}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:10px 12px 16px;max-width:760px;margin:auto}
-.tile{border:0;min-height:112px;border-radius:19px;padding:10px 5px;color:white;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;text-align:center;font:inherit;font-weight:700;box-shadow:0 4px 0 #001d3b2b,0 7px 13px #17385b22;cursor:pointer;transition:transform .15s}
-.tile:active{transform:scale(.96)}
-.tile .ico{font-family:Arial,sans-serif;font-size:35px;line-height:1.2;filter:drop-shadow(0 2px 2px #0004)}
-.tile span:last-child{font-size:clamp(11px,2.8vw,15px);line-height:1.5}
-.c1{background:linear-gradient(145deg,#15a7ee,#0649bd)}.c2{background:linear-gradient(145deg,#9eea52,#078d42)}.c3{background:linear-gradient(145deg,#ffd75b,#ed6b00)}
-.c4{background:linear-gradient(145deg,#bd6af5,#5422a7)}.c5{background:linear-gradient(145deg,#24d8b0,#008b77)}.c6{background:linear-gradient(145deg,#238ef4,#092b9b)}
-.c7{background:linear-gradient(145deg,#ff5e5e,#c40026)}.c8{background:linear-gradient(145deg,#a8e95d,#087d2d)}.c9{background:linear-gradient(145deg,#e88bff,#7824ad)}
-.c10{background:linear-gradient(145deg,#54b7ff,#073b9c)}.c11{background:linear-gradient(145deg,#78d75c,#126d31)}.c12{background:linear-gradient(145deg,#ffdc55,#f07800)}
-.c13{background:linear-gradient(145deg,#67d9c7,#008b71)}.c14{background:linear-gradient(145deg,#63aaff,#143e9c)}.c15{background:linear-gradient(145deg,#b2f56b,#238b31)}
-.notice{margin:4px 12px 18px;padding:13px 15px;border-radius:15px;background:#fff7d8;border:1px solid #f4d46c;text-align:center;line-height:1.9;font-size:13px;max-width:730px;margin-inline:auto}
-footer{text-align:center;padding:8px 15px 22px;color:#6b7d90;font-size:12px;line-height:1.8}
-.bottom{position:fixed;z-index:20;bottom:0;left:0;right:0;display:grid;grid-template-columns:repeat(5,1fr);background:linear-gradient(90deg,#06256e,#0754b9);padding:8px 4px calc(8px + env(safe-area-inset-bottom));box-shadow:0 -4px 18px #001a4a44}
-.bottom button{border:0;border-left:1px solid #ffffff55;background:transparent;color:white;font:inherit;font-size:11px;font-weight:700;display:flex;flex-direction:column;align-items:center;gap:2px}
-.bottom button:last-child{border:0}.bottom b{font-family:Arial;font-size:24px;line-height:1.2}.bottom button.active{color:#ffeb36}
-.modal{display:none;position:fixed;inset:0;z-index:40;background:#00132dcc;align-items:center;justify-content:center;padding:20px}
-.modal.open{display:flex}.modalbox{background:#fff;border-radius:22px;padding:22px;width:min(100%,390px);text-align:center;box-shadow:0 15px 50px #0005}
-.modalbox .big{font-size:44px}.modalbox h2{color:#0754a6;margin:8px 0}.modalbox p{line-height:1.9;color:#40556b}
-.close{background:#0754a6;color:white;border:0;border-radius:12px;padding:10px 25px;font:inherit;font-weight:700}
-.empty{display:none;text-align:center;color:#61748b;padding:18px}
-@media(min-width:650px){.grid{gap:14px;padding-inline:20px}.tile{min-height:135px}.hero{min-height:320px;margin:18px}.top{padding:24px}.logo{width:90px;height:90px}}
+body{margin:0;background:#f5f7f5;color:var(--ink);font-family:"Noto Nastaliq Urdu",serif;padding-bottom:94px}
+.hero{
+ min-height:265px;position:relative;display:flex;align-items:flex-start;justify-content:center;
+ text-align:center;padding:24px 14px 28px;overflow:hidden;color:#fff;
+ background:
+ linear-gradient(180deg,rgba(0,22,48,.38),rgba(0,30,24,.12) 55%,rgba(0,25,18,.30)),
+ url("https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1400&q=85") center 48%/cover no-repeat,
+ linear-gradient(135deg,#168bc1,#1d7656 60%,#b2d76d);
+}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(0,0,0,.12),transparent);pointer-events:none}
+.brand{position:relative;z-index:1;width:100%;text-shadow:0 3px 8px rgba(0,0,0,.8)}
+.brand-en{direction:ltr;font-family:Poppins,sans-serif;font-weight:800;font-size:clamp(25px,6vw,39px);line-height:1.25;letter-spacing:-1px;color:#fff;text-shadow:0 3px 0 #1745a5,0 5px 12px #001b39}
+.brand-ur{font-size:clamp(26px,7vw,42px);font-weight:700;line-height:1.8;color:#fff;text-shadow:0 3px 0 #b51f27,0 5px 12px #001b39;margin-top:2px}
+.tagline{font-size:14px;color:#fff;font-weight:600;text-shadow:0 2px 5px #001b22;margin-top:4px}
+main{max-width:760px;margin:0 auto;padding:13px 12px 18px}
+.menu-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}
+.tile{
+ min-height:142px;border:2px solid rgba(255,255,255,.9);border-radius:22px;
+ display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;
+ color:white;text-align:center;text-decoration:none;padding:12px 5px;
+ box-shadow:0 4px 0 rgba(0,0,0,.17),0 7px 14px rgba(0,0,0,.12),inset 0 2px 5px rgba(255,255,255,.55);
+ position:relative;overflow:hidden;transition:transform .15s ease,filter .15s ease;
+}
+.tile:before{content:"";position:absolute;inset:0 0 auto;height:35%;background:linear-gradient(180deg,rgba(255,255,255,.22),transparent);pointer-events:none}
+.tile:active{transform:scale(.97);filter:brightness(.95)}
+.tile .ico{font-family:Arial,sans-serif;font-size:43px;line-height:1.1;filter:drop-shadow(0 3px 3px rgba(0,0,0,.3))}
+.tile .label{font-size:clamp(12px,3.3vw,16px);font-weight:700;line-height:1.7;text-shadow:0 2px 4px rgba(0,0,0,.45)}
+.blue{background:linear-gradient(145deg,#08b8f5,#0752c5)}
+.green{background:linear-gradient(145deg,#50df20,#087b35)}
+.purple{background:linear-gradient(145deg,#ed36ef,#7100a5)}
+.orange{background:linear-gradient(145deg,#ffb21c,#f04b00)}
+.red{background:linear-gradient(145deg,#ff4969,#c90035)}
+.cyan{background:linear-gradient(145deg,#10d9f1,#0875c9)}
+.teal{background:linear-gradient(145deg,#10d7a0,#00765d)}
+.pink{background:linear-gradient(145deg,#f04cff,#8200b7)}
+.navy{background:linear-gradient(145deg,#1979ff,#032c9d)}
+.bottom-nav{
+ position:fixed;z-index:20;bottom:0;left:0;right:0;min-height:78px;
+ background:linear-gradient(180deg,#08723d,#003b25);border-top:3px solid #f5c943;
+ display:grid;grid-template-columns:repeat(5,1fr);padding:7px 4px max(8px,env(safe-area-inset-bottom));
+ box-shadow:0 -4px 15px rgba(0,0,0,.18)
+}
+.nav-item{border:0;background:transparent;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;font-family:inherit;font-size:12px;font-weight:700;cursor:pointer;min-width:0}
+.nav-item .nav-ico{font-family:Arial,sans-serif;font-size:27px;line-height:1.15;color:#fff;text-shadow:0 2px 4px #001e13}
+.nav-item.active{color:#ffe04e}
+.nav-item.active .nav-ico{color:#ffe04e}
+.nav-item.more .nav-ico{font-size:36px;color:#fff;background:linear-gradient(145deg,#4eea24,#00a43c);border:3px solid #ffe04e;border-radius:50%;width:54px;height:54px;display:grid;place-items:center;margin-top:-22px;box-shadow:0 3px 7px #001c10}
+.toast{position:fixed;z-index:30;bottom:94px;left:50%;transform:translateX(-50%);background:#173d30;color:white;padding:10px 16px;border-radius:12px;font-size:13px;box-shadow:0 4px 14px #0003;display:none;white-space:nowrap}
+@media(min-width:600px){.hero{min-height:320px}.tile{min-height:165px}.tile .ico{font-size:50px}.tile .label{font-size:18px}}
 </style>
 </head>
-<body dir="rtl">
-<header class="top">
- <div class="top-inner">
-  <button class="lang" id="langBtn" onclick="toggleLang()">English</button>
-  <div class="brandrow"><div class="logo">🏞️</div><div><div class="brand" id="brandUr">مردوال سون ویلی</div><div class="brand-en">Mardwal Soon Valley</div></div></div>
-  <div class="motto" id="motto">ہماری وادی — ہماری پہچان</div>
-  <div class="searchrow"><input id="search" placeholder="تلاش کریں..." oninput="filterTiles()"><button class="menu" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})">☰</button></div>
+<body>
+<header class="hero">
+ <div class="brand">
+  <div class="brand-en">Mardwal Soon Valley</div>
+  <div class="brand-ur">مردوال سون ویلی</div>
+  <div class="tagline">وادیٔ سون کی خبریں، سیاحت اور معلومات</div>
  </div>
 </header>
-<section class="hero">
- <div class="hero-content">
-  <div class="welcome-pill" id="welcomePill">خوش آمدید</div>
-  <h1 id="heroTitle">وادیٔ سون کی خوبصورتی، اب ایک جگہ</h1>
-  <p id="heroText">قدرتی مناظر، سیاحتی مقامات، مقامی کاروبار اور ہماری کمیونٹی سے جڑیے۔</p>
-  <div class="actions"><a href="#services" class="btn-light" id="explore">سہولیات دیکھیں</a><a href="#services" class="btn-gold" id="visit">وادیٔ سون دریافت کریں</a></div>
- </div>
-</section>
-<h2 class="section-title" id="sectionTitle">وادیٔ سون کی تمام سہولیات</h2>
-<p class="section-sub" id="sectionSub">آپ کی وادی، آپ کی اپنی ڈیجیٹل پہچان</p>
-<main class="grid" id="services">
- <button class="tile c1" data-key="news" onclick="showInfo('news')"><span class="ico">📰</span><span data-ur="تازہ ترین خبریں" data-en="Latest News">تازہ ترین خبریں</span></button>
- <button class="tile c2" data-key="mosques" onclick="showInfo('mosques')"><span class="ico">🕌</span><span data-ur="مساجد اور اسلامی خدمات" data-en="Mosques & Islamic Services">مساجد اور اسلامی خدمات</span></button>
- <button class="tile c3" data-key="hotels" onclick="showInfo('hotels')"><span class="ico">🏨</span><span data-ur="ہوٹلز اور رہائش" data-en="Hotels & Accommodation">ہوٹلز اور رہائش</span></button>
- <button class="tile c4" data-key="tourism" onclick="showInfo('tourism')"><span class="ico">🏞️</span><span data-ur="سیاحت اور مقامات" data-en="Tourism & Places">سیاحت اور مقامات</span></button>
- <button class="tile c5" data-key="market" onclick="showInfo('market')"><span class="ico">🛒</span><span data-ur="آن لائن خرید و فروخت" data-en="Online Marketplace">آن لائن خرید و فروخت</span></button>
- <button class="tile c6" data-key="sports" onclick="showInfo('sports')"><span class="ico">🏏</span><span data-ur="کھیل اور تفریح" data-en="Sports & Recreation">کھیل اور تفریح</span></button>
- <button class="tile c7" data-key="live" onclick="showInfo('live')"><span class="ico">🔴</span><span data-ur="لائیو نشریات" data-en="Live Broadcast">لائیو نشریات</span></button>
- <button class="tile c8" data-key="emergency" onclick="showInfo('emergency')"><span class="ico">🚨</span><span data-ur="ایمرجنسی نمبرز" data-en="Emergency Numbers">ایمرجنسی نمبرز</span></button>
- <button class="tile c9" data-key="people" onclick="showInfo('people')"><span class="ico">👥</span><span data-ur="اہم شخصیات" data-en="Notable People">اہم شخصیات</span></button>
- <button class="tile c10" data-key="events" onclick="showInfo('events')"><span class="ico">🗓️</span><span data-ur="تقریبات و معلومات" data-en="Events & Information">تقریبات و معلومات</span></button>
- <button class="tile c11" data-key="agriculture" onclick="showInfo('agriculture')"><span class="ico">🚜</span><span data-ur="زراعت و کاشتکاری" data-en="Agriculture">زراعت و کاشتکاری</span></button>
- <button class="tile c12" data-key="weather" onclick="showInfo('weather')"><span class="ico">🌤️</span><span data-ur="موسم کی معلومات" data-en="Weather">موسم کی معلومات</span></button>
- <button class="tile c13" data-key="marketplaces" onclick="showInfo('marketplaces')"><span class="ico">🏪</span><span data-ur="خرید و فروخت مارکیٹ" data-en="Local Markets">خرید و فروخت مارکیٹ</span></button>
- <button class="tile c14" data-key="business" onclick="showInfo('business')"><span class="ico">💼</span><span data-ur="کاروباری ڈائریکٹری" data-en="Business Directory">کاروباری ڈائریکٹری</span></button>
- <button class="tile c15" data-key="locations" onclick="showInfo('locations')"><span class="ico">📍</span><span data-ur="علاقائی معلومات" data-en="Area Information">علاقائی معلومات</span></button>
+
+<main>
+ <section class="menu-grid" aria-label="مین مینیو">
+  <a class="tile blue" href="#" data-name="تازہ خبریں"><span class="ico">▤</span><span class="label">تازہ خبریں</span></a>
+  <a class="tile green" href="#" data-name="سیاحتی مقامات"><span class="ico">📍</span><span class="label">سیاحتی مقامات</span></a>
+  <a class="tile purple" href="#" data-name="ہوٹلز"><span class="ico">▥</span><span class="label">ہوٹلز</span></a>
+  <a class="tile orange" href="#" data-name="ریسٹورنٹس"><span class="ico">🍴</span><span class="label">ریسٹورنٹس</span></a>
+  <a class="tile red" href="#" data-name="خرید و فروخت"><span class="ico">🛍</span><span class="label">خرید و فروخت</span></a>
+  <a class="tile cyan" href="#" data-name="لائیو نشریات"><span class="ico">▣</span><span class="label">لائیو نشریات</span></a>
+  <a class="tile pink" href="#" data-name="تقریبات"><span class="ico">▦</span><span class="label">تقریبات</span></a>
+  <a class="tile teal" href="#" data-name="ضروری رابطے"><span class="ico">☎</span><span class="label">ضروری رابطے</span></a>
+  <a class="tile navy" href="#" data-name="فیس بک پیج"><span class="ico">f</span><span class="label">فیس بک پیج</span></a>
+ </section>
 </main>
-<div class="empty" id="empty">کوئی سہولت نہیں ملی</div>
-<div class="notice" id="notice"><strong>اہم اطلاع</strong><br>خرید و فروخت کے اشتہارات انتظامیہ کی منظوری کے بعد شائع ہوں گے۔ لائیو نشریات صرف ایڈمن یا منظور شدہ منتظمین شروع کر سکیں گے۔</div>
-<footer>مردوال سون ویلی · Mardwal Soon Valley<br>وادیٔ سون کی خدمت کے لیے ایک ڈیجیٹل پلیٹ فارم</footer>
-<nav class="bottom">
- <button class="active" onclick="window.scrollTo({top:0,behavior:'smooth'})"><b>⌂</b><span data-ur="ہوم" data-en="Home">ہوم</span></button>
- <button onclick="document.getElementById('search').focus();window.scrollTo({top:0,behavior:'smooth'})"><b>⌕</b><span data-ur="تلاش" data-en="Search">تلاش</span></button>
- <button onclick="showInfo('live')"><b>▶</b><span data-ur="لائیو" data-en="Live">لائیو</span></button>
- <button onclick="showInfo('profile')"><b>♟</b><span data-ur="پروفائل" data-en="Profile">پروفائل</span></button>
- <button onclick="showInfo('more')"><b>•••</b><span data-ur="مزید" data-en="More">مزید</span></button>
+
+<nav class="bottom-nav" aria-label="نیچے کا مینیو">
+ <button class="nav-item active" data-name="ہوم"><span class="nav-ico">⌂</span><span>ہوم</span></button>
+ <button class="nav-item" data-name="تلاش"><span class="nav-ico">⌕</span><span>تلاش</span></button>
+ <button class="nav-item more" data-name="مزید"><span class="nav-ico">＋</span><span>مزید</span></button>
+ <button class="nav-item" data-name="اطلاعات"><span class="nav-ico">♧</span><span>اطلاعات</span></button>
+ <button class="nav-item" data-name="میرا اکاؤنٹ"><span class="nav-ico">♙</span><span>میرا اکاؤنٹ</span></button>
 </nav>
-<div class="modal" id="modal" onclick="if(event.target===this)closeInfo()"><div class="modalbox"><div class="big" id="modalIcon">ℹ️</div><h2 id="modalTitle">معلومات</h2><p id="modalText"></p><button class="close" id="closeBtn" onclick="closeInfo()">بند کریں</button></div></div>
+<div class="toast" id="toast" role="status"></div>
 <script>
-let english=false;
-const data={
-news:["تازہ ترین خبریں","📰","وادیٔ سون کی مقامی اور اہم خبریں یہاں شائع کی جائیں گی۔"],
-mosques:["مساجد اور اسلامی خدمات","🕌","وادیٔ سون کی مساجد، نماز کے اوقات اور اسلامی خدمات کی معلومات۔"],
-hotels:["ہوٹلز اور رہائش","🏨","وادیٔ سون کے ہوٹلز، گیسٹ ہاؤسز، رابطہ اور بکنگ کی معلومات۔"],
-tourism:["سیاحت اور مقامات","🏞️","وادیٔ سون کے خوبصورت سیاحتی مقامات، جھیلوں، پہاڑوں اور تاریخی جگہوں کی معلومات۔"],
-market:["آن لائن خرید و فروخت","🛒","اپنی چیز فروخت یا خریدنے کے لیے اشتہار جمع کروائیں۔ ہر اشتہار ایڈمن کی منظوری کے بعد شائع ہوگا۔"],
-sports:["کھیل اور تفریح","🏏","کرکٹ ٹورنامنٹس، کھیلوں اور تفریحی سرگرمیوں کی معلومات۔"],
-live:["لائیو نشریات","🔴","لائیو نشریات ایڈمن یا ایڈمن کی منظوری سے رجسٹرڈ منتظمین شروع کر سکیں گے۔"],
-emergency:["ایمرجنسی نمبرز","🚨","ضروری اور تصدیق شدہ ایمرجنسی رابطہ نمبرز یہاں شامل کیے جائیں گے۔"],
-people:["اہم شخصیات","👥","وادیٔ سون کی نمایاں شخصیات، خدمات اور کامیابیوں کا تعارف۔"],
-events:["تقریبات و معلومات","🗓️","علاقے کی تقریبات، میلوں، اجتماعات اور اہم پروگراموں کی تفصیلات۔"],
-agriculture:["زراعت و کاشتکاری","🚜","مقامی زراعت، فصلوں، کاشتکاری اور کسانوں کے لیے معلومات۔"],
-weather:["موسم کی معلومات","🌤️","وادیٔ سون کے موسم سے متعلق معلومات یہاں دیکھی جا سکیں گی۔"],
-marketplaces:["خرید و فروخت مارکیٹ","🏪","مقامی دکانوں، بازاروں اور دستیاب اشیا کی معلومات۔"],
-business:["کاروباری ڈائریکٹری","💼","وادیٔ سون کے کاروبار، دکانداروں اور خدمات فراہم کرنے والوں کی ڈائریکٹری۔"],
-locations:["علاقائی معلومات","📍","وادیٔ سون کے دیہات، راستوں اور مقامی سہولیات کی معلومات۔"],
-profile:["پروفائل","♟","صارف پروفائل اور اکاؤنٹ کی سہولیات آئندہ مرحلے میں شامل ہوں گی۔"],
-more:["مزید سہولیات","•••","مزید معلومات، رابطہ اور ایپ کے تعارف کے لیے یہ حصہ استعمال ہوگا۔"]
-};
-const enTitles={news:"Latest News",mosques:"Mosques & Islamic Services",hotels:"Hotels & Accommodation",tourism:"Tourism & Places",market:"Online Marketplace",sports:"Sports & Recreation",live:"Live Broadcast",emergency:"Emergency Numbers",people:"Notable People",events:"Events & Information",agriculture:"Agriculture",weather:"Weather",marketplaces:"Local Markets",business:"Business Directory",locations:"Area Information",profile:"Profile",more:"More Services"};
-const enTexts={news:"Local and important news from Soon Valley will be published here.",mosques:"Mosques, prayer times and Islamic services across Soon Valley.",hotels:"Hotel, guest-house, contact and booking information for Soon Valley.",tourism:"Explore scenic destinations, lakes, mountains and historic places in Soon Valley.",market:"Submit an item for sale. Every listing must be approved by the admin before publication.",sports:"Cricket tournaments, sports and recreational activities.",live:"Live broadcasts can be started by the admin or organizers approved by the admin.",emergency:"Verified emergency contact numbers will be added here.",people:"Profiles and achievements of notable people from Soon Valley.",events:"Details of local events, festivals and community programmes.",agriculture:"Local farming, crops and useful information for farmers.",weather:"Weather information for Soon Valley will appear here.",marketplaces:"Information about local shops, markets and available goods.",business:"A directory of businesses, shops and local service providers.",locations:"Information about villages, routes and local facilities in Soon Valley.",profile:"User profile and account features will be added in a later phase.",more:"More information, contact details and about this app."};
-function showInfo(k){let d=data[k];if(!d)return;document.getElementById("modalIcon").textContent=d[1];document.getElementById("modalTitle").textContent=english?(enTitles[k]||d[0]):d[0];document.getElementById("modalText").textContent=english?(enTexts[k]||d[2]):d[2];document.getElementById("closeBtn").textContent=english?"Close":"بند کریں";document.getElementById("modal").classList.add("open")}
-function closeInfo(){document.getElementById("modal").classList.remove("open")}
-function filterTiles(){let q=document.getElementById("search").value.trim().toLowerCase(),n=0;document.querySelectorAll(".tile").forEach(t=>{let s=t.innerText.toLowerCase(),show=s.includes(q)||Object.values(data).some(v=>v.join(" ").toLowerCase().includes(q)&&v[0]===t.dataset.key);t.style.display=show?"flex":"none";if(show)n++});document.getElementById("empty").style.display=n?"none":"block"}
-function toggleLang(){english=!english;document.documentElement.lang=english?"en":"ur";document.documentElement.dir=english?"ltr":"rtl";document.body.dir=english?"ltr":"rtl";document.getElementById("langBtn").textContent=english?"اردو":"English";document.getElementById("brandUr").textContent=english?"Mardwal Soon Valley":"مردوال سون ویلی";document.getElementById("motto").textContent=english?"Our Valley — Our Identity":"ہماری وادی — ہماری پہچان";document.getElementById("welcomePill").textContent=english?"Welcome":"خوش آمدید";document.getElementById("heroTitle").textContent=english?"The beauty of Soon Valley, all in one place":"وادیٔ سون کی خوبصورتی، اب ایک جگہ";document.getElementById("heroText").textContent=english?"Discover nature, destinations, local businesses and our community.":"قدرتی مناظر، سیاحتی مقامات، مقامی کاروبار اور ہماری کمیونٹی سے جڑیے۔";document.getElementById("explore").textContent=english?"Explore services":"سہولیات دیکھیں";document.getElementById("visit").textContent=english?"Discover Soon Valley":"وادیٔ سون دریافت کریں";document.getElementById("sectionTitle").textContent=english?"Soon Valley Services":"وادیٔ سون کی تمام سہولیات";document.getElementById("sectionSub").textContent=english?"Your valley, your digital identity":"آپ کی وادی، آپ کی اپنی ڈیجیٹل پہچان";document.getElementById("search").placeholder=english?"Search services...":"تلاش کریں...";document.querySelectorAll("[data-ur]").forEach(e=>e.textContent=english?e.dataset.en:e.dataset.ur);document.getElementById("notice").innerHTML=english?"<strong>Important Notice</strong><br>Marketplace listings are published only after admin approval. Live broadcasts can be started only by the admin or approved organizers.":"<strong>اہم اطلاع</strong><br>خرید و فروخت کے اشتہارات انتظامیہ کی منظوری کے بعد شائع ہوں گے۔ لائیو نشریات صرف ایڈمن یا منظور شدہ منتظمین شروع کر سکیں گے۔"}
+const toast=document.getElementById('toast');
+let toastTimer;
+function showToast(message){
+ toast.textContent=message+' — یہ حصہ اگلے مرحلے میں فعال ہوگا';
+ toast.style.display='block';
+ clearTimeout(toastTimer);
+ toastTimer=setTimeout(()=>toast.style.display='none',2200);
+}
+document.querySelectorAll('[data-name]').forEach(el=>{
+ el.addEventListener('click',event=>{
+  event.preventDefault();
+  if(el.classList.contains('nav-item')){
+   document.querySelectorAll('.nav-item').forEach(item=>item.classList.remove('active'));
+   el.classList.add('active');
+  }
+  if(el.dataset.name!=='ہوم') showToast(el.dataset.name);
+ });
+});
 </script>
 </body>
 </html>
